@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Criserva — Inicio</title>
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+		<meta name="theme-color" content="#0f7a6a">
+		<style>
+			:root{
+				--bg:#0f7a6a; /* page background */
+				--card-bg:#0f7a6a;
+				--muted:#9fbfb6;
+				--text:#e7f6f2;
+				--accent:#ffffff;
+				--container-width:1100px;
+			}
+			*{box-sizing:border-box}
+			html,body{height:100%;}
+			body{
+				margin:0;
+				font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+				background:var(--bg);
+				color:var(--text);
+				-webkit-font-smoothing:antialiased;
+				-moz-osx-font-smoothing:grayscale;
+			}
+			.wrap{
+				max-width:var(--container-width);
+				margin:40px auto;
+				padding:40px 28px;
+			}
+			header{
+				display:flex;
+				justify-content:space-between;
+				align-items:center;
+				margin-bottom:48px;
+			}
+			.brand{
+				display:flex;
+				align-items:center;
+				gap:14px;
+			}
+			.brand img{
+				width:64px;
+				height:64px;
+				object-fit:cover;
+				border-radius:8px;
+				box-shadow:0 4px 12px rgba(0,0,0,0.18);
+				background:#fff;
+			}
+			.brand .title{
+				font-weight:700;
+				font-size:34px;
+				color:var(--accent);
+				letter-spacing:-0.6px;
+				line-height:1;
+				display:block;
+			}
+			.brand .subtitle{
+				display:block;
+				font-size:12px;
+				color:var(--muted);
+				font-weight:500;
+				margin-top:4px;
+			}
+			nav a{
+				color:var(--accent);
+				text-decoration:none;
+				margin-left:22px;
+				font-size:14px;
+				opacity:0.95;
+			}
+			.grid{
+				display:grid;
+				grid-template-columns:repeat(3,1fr);
+				gap:34px;
+				align-items:start;
+			}
+			.card{
+				background:transparent;
+				border-radius:12px;
+				padding-top:8px;
+			}
+			.img-wrap{
+				background:#fff;
+				border-radius:12px;
+				overflow:hidden;
+				height:260px;
+				box-shadow:0 6px 20px rgba(0,0,0,0.25);
+				display:flex;
+				align-items:center;
+				justify-content:center;
+			}
+			.img-wrap img{
+				width:100%;
+				height:100%;
+				object-fit:cover;
+				display:block;
+			}
+			.card h3{
+				margin:18px 0 6px;
+				font-size:18px;
+				color:var(--accent);
+				font-weight:600;
+			}
+			.card p{
+				margin:0;
+				color:var(--muted);
+				font-size:13px;
+				line-height:1.45;
+			}
+			/* small screens */
+			@media (max-width:980px){
+				.wrap{padding:28px 18px}
+				.grid{grid-template-columns:repeat(2,1fr)}
+			}
+			@media (max-width:640px){
+				header{flex-direction:column;align-items:flex-start}
+				nav{margin-top:10px}
+				.logo{font-size:36px}
+				.grid{grid-template-columns:1fr}
+				.img-wrap{height:220px}
+			}
+		</style>
+	</head>
+	<body>
+		<div class="wrap">
+			<header>
+				<div class="brand">
+					<a href="https://ibb.co/vx6q2Ctn"><img src="https://i.ibb.co/xStLVK4T/307187382-434036655494491-2625233603666201343-n.jpg" alt="307187382-434036655494491-2625233603666201343-n" border="0"></a>
+					<div>
+						<span class="title">Criserva</span>
+						<span class="subtitle">Junta Comunal de El Cristo, Aguadulce</span>
+					</div>
+				</div>
+				<nav>
+					<a href="#contacto">Contacto</a>
+					<a href="#ayuda">Ayuda</a>
+				</nav>
+			</header>
+
+			<main>
+				<section class="grid" aria-label="Destacados">
+					<article class="card">
+						<div class="img-wrap">
+							<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb55TLkX9QSv5g0e5h5ZXg9gqE1mwaZFuFLg&s" alt="Agenda imagen">
+						</div>
+						<h3>Agenda</h3>
+						<p>Para ver e inspeccionar la disponibilidad de la zona comunal.</p>
+					</article>
+
+					<article class="card">
+						<div class="img-wrap">
+							<img src="https://cdn-icons-png.freepik.com/512/14680/14680978.png" alt="CItas imagen">
+						</div>
+						<h3>Citas</h3>
+						<p>Espacio para confirmar tu historial y citas asignadas</p>
+					</article>
+
+					<article class="card">
+						<div class="img-wrap">
+							<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1400&auto=format&fit=crop" alt="Personas aplaudiendo en una reunión">
+						</div>
+						<h3>Sobre Nosotros</h3>
+						<p>Espacio con información sobre nuestra plataforma, forma de trabajo y normas.</p>
+					</article>
+				</section>
+			</main>
+		</div>
+	</body>
+</html>
